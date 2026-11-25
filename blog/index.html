@@ -1,0 +1,19 @@
+---
+layout: default
+title: Blog Posts
+---
+<section class="section">
+  <h1>Blog</h1>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+        <span class="post-title">{{ post.title }}</span>
+      </a>
+    </li>
+    {% else %}
+    <li class="muted">No posts yet.</li>
+    {% endfor %}
+  </ul>
+</section>

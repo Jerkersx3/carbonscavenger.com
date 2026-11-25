@@ -1,0 +1,13 @@
+title: Carbon Scavenger
+description: "[Placeholder] One-line description of Carbon Scavenger."
+# Leave baseurl empty when using a custom domain (carbonscavenger.com).
+# If you serve from https://<user>.github.io/carbonscavenger.com/ instead, set it to "/carbonscavenger.com".
+baseurl: ""
+url: ""
+
+permalink: /blog/:year/:month/:day/:title/
+markdown: kramdown
+
+exclude:
+  - README.md
+  - docker-compose.yml

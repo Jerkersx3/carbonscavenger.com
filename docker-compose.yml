@@ -1,0 +1,9 @@
+services:
+  site:
+    image: jekyll/jekyll:4
+    container_name: carbonsite
+    command: jekyll serve --host 0.0.0.0 --force_polling
+    ports:
+      - "4000:4000"
+    volumes:
+      - .:/srv/jekyll
