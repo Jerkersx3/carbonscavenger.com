@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <title>{% if page.title %}{{ page.title | downcase }} | {% endif %}{{ site.title | downcase }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
@@ -12,7 +15,7 @@
 
   <header class="site-header">
     <nav class="navbar">
-      <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">CARBON SCAVENGER</a>
+      <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home"><span class="logo-mark" aria-hidden="true"></span>Carbon Scavenger</a>
       <ul class="nav-links">
         <li><a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About us</a></li>
         <li><a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact us</a></li>
@@ -27,7 +30,7 @@
 
   <footer class="site-footer">
     <div class="footer-brand">
-      <span class="logo">CARBON SCAVENGER</span>
+      <span class="logo"><span class="logo-mark" aria-hidden="true"></span>Carbon Scavenger</span>
       <p>[Placeholder tagline]</p>
       <p class="muted">&copy; {{ site.time | date: '%Y' }} Carbon Scavenger</p>
     </div>
