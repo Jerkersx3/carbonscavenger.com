@@ -2,7 +2,7 @@ title: Carbon Scavenger
 description: "Retrofit emissions capture that brings existing diesel locomotives to Tier 4 at half the cost of a new locomotive."
 # Leave baseurl empty when using a custom domain (carbonscavenger.com).
 # If you serve from https://<user>.github.io/carbonscavenger.com/ instead, set it to "/carbonscavenger.com".
-baseurl: ""
+baseurl: "/carbonscavenger.com"
 url: ""
 
 permalink: /blog/:year/:month/:day/:title/
